@@ -1,0 +1,25 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 12: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["12"] = {
+"1201": [["worldday",16558568,2013,"began"]],
+"1202": [["worldday",1028114,1997,"founded"],["worldday",18419769,2013,"founded"]],
+"1203": [["worldday",20631457,2014,"founded"],["worldday",5815740,2015,"founded"],["worldday",12257629,1949,"founded"]],
+"1204": [["worldday",206206,1950,"founded"],["worldday",757285,2000,"founded"],["worldday",1192002,2000,"founded"]],
+"1205": [["worldday",559920,2008,"founded"],["worldday",465003,1980,"founded"]],
+"1206": [["holiday",28026329,2009,"founded"],["music",434319,1969,"happened"],["national",3187073,1991,"founded"],["public",419595,1919,"founded"],["worldday",633178,1996,"founded"]],
+"1207": [["worldday",1495582,1987,"founded"]],
+"1208": [["worldday",30325011,2023,"founded"],["worldday",2603487,1967,"founded"],["worldday",4158300,2016,"founded"],["worldday",45763117,2017,"founded"]],
+"1211": [["worldday",18621241,2014,"founded"],["worldday",2723440,2008,"founded"],["worldday",2340041,2002,"founded"]],
+"1212": [["worldday",1322208,1996,"founded"],["worldday",4288433,2019,"founded"],["worldday",19564649,2017,"founded"]],
+"1214": [["public",20485826,2011,"founded"],["worldday",37081,1954,"founded"],["worldday",1142844,1990,"founded"],["worldday",6900729,2000,"founded"]],
+"1215": [["worldday",199641,1972,"founded"]],
+"1217": [["public",111716408,1971,"founded"],["worldday",470642,1999,"founded"],["worldday",490486,1985,"founded"],["worldday",1064568,1999,"founded"],["worldday",2495614,1996,"founded"],["worldday",11880318,2018,"founded"],["worldday",620418,1985,"founded"],["worldday",19921997,2012,"founded"]],
+"1218": [["worldday",1359258,2012,"began"],["worldday",4288422,2007,"founded"],["worldday",6050084,2013,"founded"],["worldday",18658493,2014,"founded"]],
+"1219": [["worldday",1667619,2011,"founded"],["worldday",4288436,2019,"founded"],["worldday",2996267,1994,"founded"],["worldday",2629868,1972,"founded"],["worldday",47002373,2017,"founded"],["worldday",85520911,2019,"released"],["worldday",85520911,2019,"founded"],["worldday",5815673,2011,"founded"],["worldday",85521192,2019,"founded"],["worldday",56280022,2017,"founded"]],
+"1220": [["worldday",26466,2006,"founded"],["worldday",47008694,2017,"founded"],["worldday",2996756,2002,"founded"],["worldday",1859716,2002,"founded"],["worldday",2795768,2012,"began"],["worldday",9248828,2002,"founded"],["worldday",60970004,2013,"began"],["worldday",2558124,2013,"founded"],["worldday",64506308,2018,"founded"]],
+"1221": [["worldday",1667668,2010,"founded"],["worldday",3521991,2010,"founded"],["worldday",105202492,2020,"began"]],
+"1222": [["worldday",22084569,2015,"began"],["worldday",22084566,2015,"founded"],["worldday",4158231,1989,"founded"]],
+"1223": [["worldday",4158447,2003,"founded"]],
+"1225": [["worldday",861945,1992,"founded"]],
+"1226": [["holiday",746851,1966,"founded"]],
+"1227": [["worldday",18419791,2013,"founded"]]
+};
